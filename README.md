@@ -1,5 +1,7 @@
 # esp-adf-esp32-a1s-morse-decode
 
+ESP-IDF: v5.5.4 (env snapshot 2026-08-23)
+
 Decodes morse code from an audio signal using [ESP32 A1S](https://github.com/johnradford49/ESP32-Audio-Kit/blob/main/esp32-audio-kit_v2.2_sch.pdf).
 
 ES8388 config: LineIn -> PGA(ALC) -> ADC -> I2S -> ESP32 DSP -> I2S -> DAC -> LineOut.
